@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tvf8-crypto.github.io/nalai8/sitemap.xml
